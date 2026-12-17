@@ -54,11 +54,12 @@ button:disabled { opacity: .6; cursor: default; }
 .hero em { color: var(--orange); font-weight: 400; }
 .hero-copy > p:not(.label) { max-width: 38ch; color: var(--muted); font-size: 1.12rem; }
 .hero .actions { margin-top: 21px; }
-.hero-print { min-width: 0; position: relative; margin: 50px 3% 24px 10%; isolation: isolate; }
+.hero-print { min-width: 0; margin: 0; }
+.print-stack { position: relative; isolation: isolate; contain: paint; display: grid; padding: 10% 8% 8% 6%; }
 .hero-print img { display: block; width: 100%; height: auto; object-fit: cover; aspect-ratio: 1.49; padding: 10px 10px 33px; background: var(--white); box-shadow: 0 14px 25px #523d3436; }
-.hero-print .print-front { position: relative; transform: rotate(-5deg); }
-.hero-print .print-back { position: absolute; top: -14%; left: 15%; width: 84%; transform: rotate(9deg); }
-.hero-print figcaption { margin-top: 17px; text-align: right; color: var(--muted); font-size: .82rem; }
+.hero-print .print-front { position: relative; transform: rotate(-3deg); }
+.hero-print .print-back { position: absolute; top: 7%; left: 21%; width: 70%; transform: rotate(7deg); }
+.hero-print figcaption { margin: 0 7% 0 0; text-align: right; color: var(--muted); font-size: .82rem; }
 .band { border-block: 1px solid var(--rule); }
 .band-inner { display: grid; grid-template-columns: repeat(3,1fr); }
 .band-inner a { display: block; text-decoration: none; padding: 12px 14px; }
@@ -144,7 +145,8 @@ dialog .actions { margin-top: 11px; gap: 6px; }
   .hero h1 { font-size: clamp(4.3rem,13vw,6rem); margin-block: 13px; }
   .hero-copy > p:not(.label) { font-size: 1rem; }
   .hero .actions { margin-top: 14px; }
-  .hero-print { margin: 43px 7% 6px 4%; }
+  .hero-print { margin: 0; }
+  .print-stack { padding-top: 11%; }
   .hero-print img { padding: 6px 6px 21px; }
   .hero-print figcaption { margin-top: 12px; }
   .band-inner a { padding: 8px 5px; font-size: .84rem; }
