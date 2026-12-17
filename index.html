@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee5">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Golden Hour Studio Sarajevo. Izračunajte cijenu izrade fotografija, pripremite upit i preuzmite fotografije u SCC-u.">
+  <title>Golden Hour Studio | Izrada fotografija u Sarajevu</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+  <header class="header"><div class="wrap header-inner">
+    <a class="brand" href="#pocetak" aria-label="Golden Hour Studio, početna"><span class="brand-name">Golden<span>Hour</span></span><small>STUDIO · SARAJEVO</small></a>
+    <nav id="nav" aria-label="Glavna navigacija"><a href="#izracun">Formati i cijene</a><a href="#kako">Kako naručiti</a><a href="#kontakt">Preuzimanje</a></nav>
+    <a href="#izracun" class="button dark header-cta">Izračunaj cijenu</a>
+    <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Otvori meni"><span></span><span></span></button>
+  </div></header>
+  <main id="main">
+    <section class="hero" id="pocetak"><div class="wrap hero-inner">
+      <div class="hero-copy"><p class="label">IZRADA FOTOGRAFIJA · SARAJEVO</p><h1>S&nbsp;telefona<br>na <em>papir.</em></h1><p>Odaberite format i broj otisaka. Pripremite poruku za studio i preuzmite gotove fotografije u SCC-u.</p><div class="actions"><a class="button dark" href="#izracun">Izračunaj cijenu</a><a class="text-link" href="#kontakt">Gdje preuzeti</a></div></div>
+      <figure class="hero-print"><img class="print-back" src="assets/second.webp" alt="" width="960" height="640"><img class="print-front" src="assets/hero.webp" alt="Vjenčana fotografija Golden Hour Studija na Baščaršiji" width="960" height="640" fetchpriority="high"><figcaption>Fotografije iz Golden Hour portfolija</figcaption></figure>
+    </div></section>
+    <div class="band"><div class="wrap band-inner"><a href="#izracun"><strong>5 formata</strong><small>Od 10 × 15 cm do A4</small></a><a href="#kako"><strong>Viber ili e-mail</strong><small>Slanje originala iz telefona</small></a><a href="#kontakt"><strong>SCC, 3. sprat</strong><small>Lično preuzimanje</small></a></div></div>
+
+    <section class="section wrap" id="izracun">
+      <div class="section-head"><h2>Formati i cijene</h2><p>Dodajte količinu uz formate koje želite. Popust za 10 × 15 cm obračunava se prema ukupnom broju otisaka tog formata.</p></div>
+      <div class="order-grid">
+        <div class="formats"><div class="formats-head"><span>Format</span><span>Cijena po komadu</span><span>Količina</span></div><div id="formats"></div><noscript>Za obračun je potreban JavaScript. <a href="https://www.goldenhour.ba/izrada-fotografija">Pogledajte službeni cjenovnik.</a></noscript><div class="tiers"><h3>10 × 15 cm po količini</h3><ul id="tiers"></ul><p>Informativne cijene prema količinskoj tabeli studija. Potvrdite cijenu i rok prije naručivanja. <a href="https://www.goldenhour.ba/izrada-fotografija" target="_blank" rel="noopener noreferrer">Izvorni cjenovnik</a></p></div></div>
+        <section class="basket" aria-labelledby="basket-title"><h3 id="basket-title">Vaš izbor</h3><ul id="items"></ul><div class="total"><span>Informativno ukupno</span><output id="amount" aria-live="polite">0,00 KM</output></div><p class="pickup">Preuzimanje u SCC-u, 3. sprat</p><button type="button" class="button amber" id="prepare" disabled>Pripremi poruku</button><p id="quantity-status" role="status"></p></section>
+      </div>
+    </section>
+
+    <section class="how section" id="kako"><div class="wrap how-inner"><div><p class="label">OD IZBORA DO PREUZIMANJA</p><h2>Kako naručiti</h2></div><ol><li><h3>Unesite format i količinu</h3><p>Brojite otiske. Ako istu fotografiju želite dva puta, unesite dva primjerka.</p></li><li><h3>Pošaljite poruku i originale</h3><p>Otvorite e-mail nacrt ili kopirajte poruku za Viber. Fotografije dodajte u razgovoru ili kao prilog, po mogućnosti u originalnoj rezoluciji.</p></li><li><h3>Preuzmite u SCC-u</h3><p>Studio potvrđuje cijenu i kada su fotografije gotove. Preuzimanje je lično na 3. spratu.</p></li></ol></div></section>
+
+    <section class="wrap section details" id="pitanja"><div><h2>Česta pitanja</h2></div><div class="faq"><details><summary>Kako zadržati cijeli kadar?</summary><p>Omjer fotografije s telefona i omjer papira često se razlikuju. U poruci napomenite želite li zadržati cijeli kadar ili fotografiju preko cijelog papira. Studio će potvrditi opcije za vaš format.</p></details><details><summary>Kako funkcioniše količinska cijena?</summary><p>Za 10 × 15 cm količinska cijena se primjenjuje na svaki otisak tog formata. Ostali formati imaju zasebne cijene.</p></details><details><summary>Koliko traje izrada?</summary><p>Rok dogovarate sa studijem nakon što pošaljete format, količinu i fotografije.</p></details><details><summary>Mogu li i naručiti fotografisanje?</summary><p>Da. Za fotografisanje vjenčanja, portrete, događaje i druge usluge pogledajte <a href="https://www.goldenhour.ba/" target="_blank" rel="noopener noreferrer">službenu stranicu studija</a>.</p></details></div></section>
+
+    <section class="contact section" id="kontakt"><div class="wrap contact-inner"><div><p class="label">GOLDEN HOUR STUDIO</p><h2>Preuzimanje<br>u SCC-u.</h2><address>Sarajevo City Center, 3. sprat<br>Vrbanja 1, Sarajevo</address><div class="actions"><a class="button amber" href="https://www.google.com/maps/search/?api=1&amp;query=Sarajevo%20City%20Center%20Vrbanja%201" target="_blank" rel="noopener noreferrer">Otvori mapu</a><a class="text-link" href="https://www.goldenhour.ba/kontakt" target="_blank" rel="noopener noreferrer">Službeni kontakt</a></div></div><div class="contact-links"><a href="tel:+38761075211">+387 61 075 211</a><a href="mailto:goldenhourstudio1@gmail.com">goldenhourstudio1@gmail.com</a><a href="viber://chat?number=%2B38761075211">Otvori Viber</a></div></div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#pocetak">Golden<span>Hour</span></a><small>Prijedlog stranice za izradu fotografija · Taktmera</small><a href="https://www.goldenhour.ba/" target="_blank" rel="noopener noreferrer">Službena stranica</a></footer>
+  <div class="mobile-bar"><a href="tel:+38761075211">Pozovi</a><a class="button dark" href="#izracun">Izračunaj cijenu</a></div>
+
+  <dialog id="draft" aria-labelledby="draft-title"><div class="dialog-inner"><button type="button" id="close-draft" aria-label="Zatvori poruku">×</button><h2 id="draft-title">Poruka za studio</h2><label for="note">Napomena o kadriranju ili roku <small>(opciono)</small></label><textarea id="note" rows="2" maxlength="250" placeholder="Npr. molim vas da zadržite cijeli kadar."></textarea><pre id="message"></pre><p>U Viber ili e-mail dodajte originale. Studio potvrđuje cijenu i termin preuzimanja.</p><div class="actions"><button type="button" class="button dark" id="copy">Kopiraj poruku</button><a class="button outline" href="viber://chat?number=%2B38761075211">Otvori Viber</a><a class="button outline" id="email">Otvori e-mail nacrt</a></div><p id="copy-status" role="status"></p></div></dialog>
+</body>
+</html>
